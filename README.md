@@ -1,7 +1,11 @@
-# happy-checker [![NPM version][NPMIMGURL]][NPMURL]
+# happy-checker [![License][LicenseIMGURL]][LicenseURL] [![NPM version][NPMIMGURL]][NPMURL] [![Build Status][BuildStatusIMGURL]][BuildStatusURL]
 
 [NPMIMGURL]: https://img.shields.io/npm/v/happy-checker.svg?style=flat&longCache=true
 [NPMURL]: https://npmjs.org/package/happy-checker "npm"
+[BuildStatusURL]: https://github.com/coderaiser/happy-checker/actions?query=workflow%3A%22Node+CI%22 "Build Status"
+[BuildStatusIMGURL]: https://github.com/coderaiser/happy-checker/workflows/Node%20CI/badge.svg
+[LicenseIMGURL]: https://img.shields.io/badge/license-MIT-317BF9.svg?style=flat
+[LicenseURL]: https://tldrlegal.com/license/mit-license "MIT License"
 
 DSL to check objects, with coverage of checkers. Used by [`@putout/type-checker`](https://github.com/coderaiser/putout/tree/master/packages/type-checker#readme).
 
