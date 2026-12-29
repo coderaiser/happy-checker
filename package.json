@@ -4,7 +4,7 @@
   "type": "module",
   "author": "coderaiser <mnemonic.enemy@gmail.com> (https://github.com/coderaiser)",
   "description": "DSL to check objects, with coverage of checkers",
-  "homepage": "https://github.com/coderaiser/putout/tree/master/packages/happy-checker#readme",
+  "homepage": "https://github.com/coderaiser/happy-checker#readme",
   "main": "lib/checker.js",
   "exports": {
     ".": "./lib/checker.js",
@@ -14,8 +14,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/coderaiser/putout.git",
-    "directory": "packages/happy-checker"
+    "url": "git+https://github.com/coderaiser/happy-checker.git"
   },
   "scripts": {
     "wisdom": "madrun wisdom",

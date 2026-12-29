@@ -10,7 +10,7 @@ type InstrumentOverride = {
     };
     coverage?: Map<string, CoverageEntry>;
     instrumentName?: string;
-    stackIndex?: number;
+    caller?: (...args: never[]) => unknown;
     [key: string]: unknown;
 };
 
