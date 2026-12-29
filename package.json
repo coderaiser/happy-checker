@@ -1,6 +1,6 @@
 {
   "name": "happy-checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "author": "coderaiser <mnemonic.enemy@gmail.com> (https://github.com/coderaiser)",
   "description": "DSL to check objects, with coverage of checkers",
